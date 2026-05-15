@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Messagerie</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="chat-header">
+        <div class="avatar" id="my-avatar">?</div>
+        <div>
+          <h3 id="my-name">Loading...</h3>
+          <span class="status">Online</span>
+        </div>
+      </header>
+
+      <section class="messages" id="messages"></section>
+
+      <footer class="input-bar">
+        <input type="text" id="message-input" placeholder="Type a message..." />
+        <button id="send-button">Send</button>
+      </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>
